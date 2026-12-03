@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "肉そば家 笑梟（ふくろう）｜西新宿 そば ラーメン",
+    "weeklyHours": {
+      "日曜日の営業時間": "11:00-14:30",
+      "月曜日の営業時間": "11:00-14:30, 17:00-20:30",
+      "火曜日の営業時間": "11:00-14:30, 17:00-20:30",
+      "水曜日の営業時間": "11:00-14:30, 17:00-20:30",
+      "木曜日の営業時間": "11:00-14:30, 17:00-20:30",
+      "金曜日の営業時間": "11:00-14:30",
+      "土曜日の営業時間": "11:00-14:30, 17:00-20:30"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=13764296390749089342"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=13764296390749089342",
+    "https://fukurou29.com/",
+    "https://fukurou29.com/news/2F7OJnYr",
+    "https://r.gnavi.co.jp/7bn4kr7k0000/map/"
+  ],
+  "photoSource": {
+    "folder": "1hT8PkiA_SC1ybo1JpODqgZgXRjQ1NSh4",
+    "hero": {
+      "driveId": "1CWD58FGGypdF_LmxePMJNGJiKK591scu",
+      "title": "IMG_3953.JPG",
+      "width": 1280,
+      "height": 852
+    },
+    "detail": {
+      "driveId": "1aIUfFXSw0APhqjuOy9FfdHU0T6a0qIJS",
+      "title": "IMG_3951.JPG",
+      "width": 1280,
+      "height": 852
+    }
+  },
+  "omissions": [
+    "現在価格・英語対応・支払方法は未掲載。",
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。",
+    "公式トップは本文取得不可。直近調査済み公式ニュースとGoogle情報を併用。確認できない第3の料理・価格は追加しない。"
+  ]
+}
